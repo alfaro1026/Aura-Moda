@@ -1,0 +1,76 @@
+CSS
+/* =========================================
+   1. RESET Y CONFIGURACIÓN DE FUENTES
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables para cambiar los colores de toda la web fácilmente */
+:root {
+    --primary-color: #2c3e50;    /* Azul oscuro para menú y footer */
+    --accent-color: #e74c3c;     /* Rojo/Coral para destacar cosas */
+    --light-bg: #f8f9fa;         /* Gris muy claro para fondos */
+    --dark-text: #333333;        /* Negro suave para textos */
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth; /* Hace que el salto entre secciones sea suave */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Aplicamos la fuente de Google Fonts */
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* =========================================
+   2. ESTILOS BASE: HEADER, NAV Y FOOTER
+   ========================================= */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1.5rem 2rem;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    list-style: none; /* Quita los puntitos negros de la lista */
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none; /* Quita el subrayado clásico */
+    font-weight: 400;
+}
+
+nav a:hover {
+    color: var(--accent-color); /* Cambia de color al pasar el mouse */
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+3. PROPIEDAD BACKGROUND (Requisito de la rúbrica)
+   ========================================= */
+#inicio {
+    /* Combinamos un degradado oscuro y una imagen de stock de moda */
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.9), rgba(231, 76, 60, 0.8)), 
+                url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200') no-repeat center/cover;
+    color: var(--white);
+    padding: 4rem 2rem;
+    text-align: center;
+}
